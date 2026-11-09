@@ -1,10 +1,13 @@
 # Crevice Changelog
 
 ## Unreleased Changes
+
+## [0.21.0] - 2026-11-09
 * Updated to glam 0.34.
 * Field visibility is now carried over to all generated structs ([#73])
 
 [#73]: https://github.com/LPGhatguy/crevice/pull/73
+[0.21.0]: https://github.com/LPGhatguy/crevice/releases/tag/v0.21.0
 
 ## [0.20.1] - 2026-06-29
 * Fixed version references
